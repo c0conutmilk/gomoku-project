@@ -1,6 +1,6 @@
 # Gomoku
 
-A simple Gomoku (five in a row) game where you play against the computer.
+A simple Gomoku (five in a row) game where you play against the computer. Created for ESC180 Project 2.
 
 ## Play
 
